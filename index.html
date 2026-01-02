@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jokes App</title>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="site-brand">
+            <h1>Jokes<span class="accent">App</span></h1>
+            <p class="muted">Share, laugh, repeat.</p>
+        </div>
+    </header>
+
+    <main class="layout">
+        <aside class="sidebar">
+            <div class="container">
+                <div id="auth-section">
+                    <h2 id="form-title">Daftar / Login</h2>
+                    <input type="email" id="email" placeholder="Email">
+                    <input type="password" id="password" placeholder="Password">
+                    <button id="btn-action">Register</button>
+                    <p id="toggle-auth">Sudah punya akun? <span>Login di sini</span></p>
+                </div>
+                <div id="main-section" class="hidden">
+                    <h3>Halo, Kamu Berhasil Login!</h3>
+                    <div id="joke-box">
+                        <p id="joke-text">Tekan tombol di bawah buat dapet jokes!</p>
+                    </div>
+                    <button id="btn-joke">Kasih Jokes Dong!</button>
+                </div>
+
+                <div id="account-section" class="card hidden">
+                    <h4>Akun</h4>
+                    <div id="account-email" class="muted">-</div>
+                    <div style="margin-top:8px;"><button id="btn-logout" class="secondary">Logout</button></div>
+                </div>
+            </div>
+        </aside>
+
+        <section class="content">
+            <div class="card share">
+                <h3>Punya Jokes Sendiri? Share di sini!</h3>
+                <textarea id="my-joke-input" placeholder="Ketik jokes recehmu di sini..." rows="3"></textarea>
+                <div class="actions-row">
+                    <button id="btn-upload" class="secondary">Upload ke Database</button>
+                </div>
+            </div>
+
+            <div class="card">
+                <h4>Jokes dari User lain:</h4>
+                <ul id="list-container"></ul>
+            </div>
+        </section>
+    </main>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>
